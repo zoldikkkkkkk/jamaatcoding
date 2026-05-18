@@ -1,0 +1,26 @@
+{
+  "showGettingStartedBanner": false,
+  "hasMigratedDailyNoteSettings": true,
+  "hasMigratedWeeklyNoteSettings": true,
+  "daily": {
+    "available": true,
+    "format": "YYYY-MM-DD",
+    "template": "templates/daily",
+    "folder": "daily"
+  },
+  "weekly": {
+    "available": true,
+    "format": "YYYY-[W]ww",
+    "template": "",
+    "folder": "daily"
+  },
+  "monthly": {
+    "available": false
+  },
+  "quarterly": {
+    "available": false
+  },
+  "yearly": {
+    "available": false
+  }
+}
