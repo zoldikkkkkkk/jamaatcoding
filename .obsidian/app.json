@@ -6,5 +6,5 @@
   "useMarkdownLinks": false,
   "showLineNumber": true,
   "spellcheck": true,
-  "spellcheckLanguages": ["ru", "en"]
+  "spellcheckLanguages": null
 }
